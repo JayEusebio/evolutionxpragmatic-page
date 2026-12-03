@@ -1,0 +1,24 @@
+<!-- ============ TOP BAR ============ -->
+<header class="topbar" id="topbar">
+  <div class="topbar__row">
+    <div class="topbar__left">
+      <button class="icon-btn" type="button" data-open-sheet aria-haspopup="dialog" aria-controls="sheet" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
+      <a class="brand" href="https://ph.747.live/" aria-label="747LIVE home">
+        <svg class="brand__mark"><use href="#logo"/></svg>
+        <span class="brand__word">747<b>LIVE</b></span>
+      </a>
+    </div>
+    <nav class="pillnav" aria-label="Main">
+      <a href="https://ph.747.live">Home</a>
+      <a href="https://ph.747.live/live">Live</a>
+      <a href="https://ph.747.live/prematch">Pre-match</a>
+      <a href="https://ph.747.live/casino">Casino</a>
+      <a href="https://ph.747.live/live-casino" aria-current="page">Live Casino</a>
+      <a href="https://ph.747.live/casino-tournaments">Tournaments</a>
+    </nav>
+    <div class="topbar__actions">
+      <a class="icon-btn" href="https://tawk.to/chat/747live" aria-label="Live chat"><svg><use href="#i-chat"/></svg></a>
+      <a class="btn btn--gold btn--sm" href="https://ph.747.live/?accounts=*&register=*">Login / Sign Up</a>
+    </div>
+  </div>
+</header>

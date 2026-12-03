@@ -1,0 +1,24 @@
+[
+  {
+    "created_at": "2026-10-22T04:26:14.146297Z",
+    "display_name": "GPT Image 2.5",
+    "id": "f5c138f3-b667-443d-b478-2d84684aab4b",
+    "job_type": "gpt_image_2_5",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KH0mq5eTNt3Xw1KrinwFYZTiH0/hf_20261022_042614_f5c138f3-b667-443d-b478-2d84684aab4b_min.webp",
+    "params": {
+      "aspect_ratio": "1:1",
+      "background": "transparent",
+      "height": 1024,
+      "medias": [],
+      "model": "flare",
+      "prompt": "A tall slightly leaning stack of casino chips in purple and black with gold edge inserts, two chips tumbling off the top in mid-air, three gold coins floating beside it. Premium 3D product render, isolated object on a fully transparent background, no shadow plate, no text, no logos. Glossy materials, deep royal purple and violet with jet black and thin brushed gold accents, soft studio key light with cool lilac rim light, subtle reflections, octane render quality, centered composition with generous padding.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1024
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KH0mq5eTNt3Xw1KrinwFYZTiH0/hf_20261022_042614_f5c138f3-b667-443d-b478-2d84684aab4b.png",
+    "status": "completed"
+  }
+]

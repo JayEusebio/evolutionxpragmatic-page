@@ -1,0 +1,64 @@
+<!-- ============ BOTTOM BAR (same buttons as the original, new look) ============ -->
+<nav class="tabbar" aria-label="Quick links">
+  <a href="https://ph.747.live/live"><span class="tabbar__ico"><svg><use href="#i-live"/></svg><i class="tabbar__dot" aria-hidden="true"></i></span><span>Live</span></a>
+  <a href="https://ph.747.live/prematch"><span class="tabbar__ico"><svg><use href="#i-ball"/></svg></span><span>Pre-Match</span></a>
+  <a href="https://ph.747.live/prematch?betslip=open"><span class="tabbar__ico"><svg><use href="#i-betslip"/></svg><i class="tabbar__count" aria-label="0 selections">0</i></span><span>Betslip</span></a>
+  <a href="https://ph.747.live/casino"><span class="tabbar__ico"><svg><use href="#i-slot"/></svg></span><span>Casino</span></a>
+  <a href="https://ph.747.live/games"><span class="tabbar__ico"><svg><use href="#i-chip"/></svg></span><span>Games</span></a>
+  <a href="https://ph.747.live/blue-envelope"><span class="tabbar__ico"><svg><use href="#i-envelope"/></svg></span><span>Blue Envelope</span></a>
+</nav>
+
+<!-- ============ MENU SHEET: every navigation item from the original site ============ -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet__backdrop" data-close-sheet></div>
+  <div class="sheet__panel">
+    <div class="sheet__grab" aria-hidden="true"></div>
+    <div class="sheet__top">
+      <h2 id="sheet-title" class="sheet__title">Menu</h2>
+      <button class="icon-btn" type="button" data-close-sheet aria-label="Close menu"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <label class="search">
+      <svg><use href="#i-search"/></svg>
+      <input type="search" placeholder="Search games, e.g. Speed Baccarat" aria-label="Search games">
+    </label>
+
+    <a class="sheet__home" href="https://ph.747.live"><svg><use href="#i-home"/></svg>Home</a>
+
+    <p class="sheet__group">Sports</p>
+    <div class="tiles">
+      <a href="https://ph.747.live/live"><svg><use href="#i-live"/></svg>Live</a>
+      <a href="https://ph.747.live/prematch"><svg><use href="#i-ball"/></svg>Pre-match</a>
+      <a href="https://ph.747.live/powerfull-wheel"><svg><use href="#i-wheel"/></svg>Powerful Wheel</a>
+    </div>
+    <p class="sheet__group">Casino</p>
+    <div class="tiles">
+      <a href="https://ph.747.live/casino"><svg><use href="#i-slot"/></svg>Casino</a>
+      <a href="https://ph.747.live/live-casino" aria-current="page"><svg><use href="#i-cards"/></svg>Live Casino</a>
+      <a href="https://ph.747.live/747"><svg><use href="#i-heart"/></svg>747 💚</a>
+    </div>
+    <p class="sheet__group">Maya mini app</p>
+    <div class="tiles tiles--4">
+      <a href="https://ph.747.live/live-maya-mini-app"><svg><use href="#i-live"/></svg>Live</a>
+      <a href="https://ph.747.live/pre-match-maya-mini-app"><svg><use href="#i-ball"/></svg>Pre-match</a>
+      <a href="https://ph.747.live/casino-maya-mini-app"><svg><use href="#i-slot"/></svg>Casino</a>
+      <a href="https://ph.747.live/live-casino-maya-mini-app"><svg><use href="#i-cards"/></svg>Live Casino</a>
+    </div>
+    <p class="sheet__group">Tournaments</p>
+    <div class="tiles tiles--2">
+      <a href="https://ph.747.live/casino-tournaments"><svg><use href="#i-trophy"/></svg>Casino Tournaments</a>
+      <a href="https://ph.747.live/sports-tournaments"><svg><use href="#i-trophy"/></svg>Sports Tournaments</a>
+    </div>
+    <p class="sheet__group">More</p>
+    <div class="tiles">
+      <a href="https://ph.747.live/more/blast"><svg><use href="#i-bolt"/></svg>Blast</a>
+      <a href="https://ph.747.live/home-landing-page"><svg><use href="#i-home"/></svg>Home Landing Page</a>
+      <a href="https://ph.747.live/scrollable-banner"><svg><use href="#i-gift"/></svg>Scrollable Banner</a>
+      <a href="https://ph.747.live/ping"><svg><use href="#i-bolt"/></svg>Ping</a>
+    </div>
+    <div class="sheet__foot">
+      <button type="button" class="btn btn--line btn--sm"><svg><use href="#i-globe"/></svg>English</button>
+      <a class="btn btn--gold btn--sm" href="https://ph.747.live/?accounts=*&register=*">Login / Sign Up</a>
+    </div>
+  </div>
+</div>
+

@@ -1,0 +1,63 @@
+
+/* ==========================================================
+   TOP NAVIGATION: copied from the Maya Deposit page (mirrors the live site)
+   ========================================================== */
+:root { --hdr-bg: #192b4a; --hdr-gold: #d4af37; --hdr-green: #009b6e; --hdr-btn: #2b3b58; --body: var(--f-sans); }
+.site-header :where(a) { color: inherit; text-decoration: none; }
+.site-header :where(button) { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.site-header :where(img) { display: block; max-width: 100%; height: auto; }
+.site-header{position:sticky;top:0;z-index:50;background:var(--hdr-bg);border-bottom:4px solid var(--hdr-gold);font-family:"Oswald",sans-serif}
+.hdr{height:60px;display:flex;align-items:center;gap:12px;padding:0 14px}
+.hdr__logo img{width:40px;height:40px;object-fit:contain}
+.hdr__nav{display:none}
+.hdr__right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.hdr__chat{width:36px;height:34px;border-radius:7px;background:var(--hdr-btn);display:grid;place-items:center;color:#fff}
+.hdr__login{height:34px;padding:0 12px;border-radius:5px;display:flex;align-items:center;font-weight:500;font-size:15px;color:#fff;border:2px solid #fff;letter-spacing:.2px}
+.hdr__login .d{display:none}
+.hdr__theme,.hdr__search{display:none}
+.hdr__burger{width:36px;height:34px;display:grid;place-content:center;gap:5px}
+.hdr__burger span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.hdr__burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hdr__burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.hdr__burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hdr__drawer{display:flex;flex-direction:column;padding:6px 14px 16px;border-top:1px solid rgba(255,255,255,.08)}
+.hdr__drawer[hidden]{display:none}
+.hdr__drawer a{padding:12px 2px;text-transform:uppercase;font-size:16px;color:#fff;border-bottom:1px solid rgba(255,255,255,.06)}
+
+@media (min-width:1100px){
+  .hdr{height:78px;padding:0 10px 0 40px;gap:0}
+  .hdr__logo{margin-right:44px}
+  .hdr__logo img{width:52px;height:52px}
+  .hdr__nav{display:flex;align-items:center;gap:10px}
+  .hdr__nav>a,.hdr__dd>button{font-size:15px;text-transform:uppercase;color:#fff;letter-spacing:-.1px;padding:6px 0;display:flex;align-items:center;gap:8px}
+  .hdr__nav>a:hover,.hdr__dd>button:hover{color:var(--hdr-gold)}
+  .hdr__dd{position:relative;margin:0 6px 0 0}
+  .hdr__menu{position:absolute;top:100%;left:-12px;min-width:210px;background:var(--hdr-bg);border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:6px;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
+  .hdr__dd:hover .hdr__menu,.hdr__dd:focus-within .hdr__menu{opacity:1;visibility:visible;transform:none}
+  .hdr__menu a{display:block;padding:9px 10px;text-transform:uppercase;font-size:14px;color:#fff;border-radius:5px}
+  .hdr__menu a:hover{background:var(--hdr-btn)}
+  .hdr__right{gap:0}
+  .hdr__chat{margin-right:8px}
+  .hdr__login{background:var(--hdr-green);border:0;height:30px;padding:0 4px;border-radius:3px;font-size:15px;margin-right:26px}
+  .hdr__login .d{display:inline}.hdr__login .m{display:none}
+  .hdr__theme{display:flex;align-items:center;justify-content:space-between;width:60px;height:32px;border-radius:16px;background:var(--hdr-green);padding:0 4px 0 9px;color:#fff;margin-right:20px}
+  .hdr__theme i{width:22px;height:22px;border-radius:50%;background:#fff}
+  .hdr__search{display:flex;align-items:center;width:230px;height:44px;border-radius:6px;background:#14233f;padding:0 12px 0 8px;color:var(--hdr-green)}
+  .hdr__search input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font:400 14px var(--body)}
+  .hdr__search input::placeholder{color:#8a96a8}
+  .hdr__burger,.hdr__drawer{display:none!important}
+}
+@media (max-width:1099px){
+  .hdr__chat,.hdr__login,.hdr__burger{height:40px}
+  .hdr__chat,.hdr__burger{width:42px}
+  .hdr__login{padding:0 14px}
+}
+@media (min-width:1100px) and (max-width:1359px){
+  .hdr{padding-left:24px}
+  .hdr__logo{margin-right:24px}
+  .hdr__search{display:none}
+  .hdr__login{margin-right:14px}
+  .hdr__theme{margin-right:0}
+}
+@media (min-width:1100px) and (max-width:1199px){.hdr__theme{display:none}.hdr__login{margin-right:6px}}
+@media (min-width:1100px){:root{--top-h:82px}}

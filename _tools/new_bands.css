@@ -1,0 +1,36 @@
+/* one tilted ribbon: a glossy red-to-purple strip with gold edges, and a glass strip with outlined type under it */
+.bands { position: relative; overflow: hidden; margin-top: -2px; padding: clamp(34px, 7vw, 64px) 0; }
+.bands__tilt { width: 112%; margin-left: -6%; transform: rotate(-3deg); }
+.ticker { position: relative; overflow: hidden; }
+.ticker--a {
+  z-index: 1; padding: clamp(12px, 2.4vw, 20px) 0; color: #fff;
+  background: linear-gradient(90deg, #b3123d 0%, #e3264d 28%, #b41f86 58%, #7b35e0 82%, #5a22b8 100%);
+  border-block: 1px solid rgba(255, 214, 120, .75);
+  box-shadow: 0 1px 0 rgba(255,255,255,.28) inset, 0 -10px 24px rgba(0,0,0,.25) inset, 0 22px 44px -18px rgba(226, 38, 77, .55);
+}
+.ticker--a::after { /* a light sheen that sweeps across now and then */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.28) 50%, transparent 60%) -60% 0 / 50% 100% no-repeat;
+  animation: sheen 7s ease-in-out infinite;
+}
+@keyframes sheen { 0%, 60% { background-position: -60% 0; } 100% { background-position: 160% 0; } }
+.ticker--b {
+  padding: clamp(9px, 1.8vw, 14px) 0; color: transparent;
+  background: linear-gradient(180deg, rgba(123,53,224,.16), rgba(20,8,24,.7));
+  border-bottom: 1px solid rgba(255, 222, 240, .12);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.ticker__track { display: flex; align-items: center; width: max-content; animation: tick 34s linear infinite; }
+.ticker--b .ticker__track { animation-direction: reverse; animation-duration: 42s; }
+.ticker span { padding: 0 .6em; font: 400 clamp(24px, 5.6vw, 42px)/1 var(--f-display); text-transform: uppercase; letter-spacing: .01em; white-space: nowrap; }
+.ticker--a span { text-shadow: 0 2px 10px rgba(60, 0, 30, .35); }
+.ticker--b span { font-size: clamp(18px, 4vw, 30px); letter-spacing: .04em; -webkit-text-stroke: 1px rgba(255, 222, 240, .55); }
+.ticker i { flex: none; display: block; }
+.ticker--a i { /* gold four-point star */
+  width: clamp(14px, 2.6vw, 20px); aspect-ratio: 1;
+  background: linear-gradient(160deg, #fff3c4, #ffc531 45%, #c98a12);
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  filter: drop-shadow(0 0 6px rgba(255, 197, 49, .8));
+}
+.ticker--b i { width: 6px; height: 6px; border-radius: 50%; background: #c39bff; box-shadow: 0 0 10px #c39bff; }
+@keyframes tick { to { transform: translateX(-50%); } }

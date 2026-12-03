@@ -1,0 +1,79 @@
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <a class="brand brand--lg" href="https://ph.747.live/" aria-label="747LIVE home">
+      <svg class="brand__mark"><use href="#logo"/></svg><span class="brand__word">747<b>LIVE</b></span>
+    </a>
+    <div class="fgroups">
+      <details open><summary>About<svg><use href="#i-chev"/></svg></summary>
+        <a href="https://ph.747.live/about-us">About Us</a><a href="https://ph.747.live/responsible-gaming">Responsible Gaming</a><a href="https://ph.747.live/affiliate-program">Affiliate Program</a></details>
+      <details><summary>Help<svg><use href="#i-chev"/></svg></summary>
+        <a href="https://ph.747.live/faqs">FAQs</a><a href="https://ph.747.live/casino-rules">Casino</a><a href="https://ph.747.live/sportsbook-rules">Sportbook Rules</a><a href="https://ph.747.live/poker">Poker</a><a href="https://ph.747.live/betbuilder-rules">Betbuilder Rules</a></details>
+      <details><summary>Statistics<svg><use href="#i-chev"/></svg></summary>
+        <a href="https://ph.747.live/live-calendar">Live Calendar</a><a href="https://ph.747.live/statistics">Statistics</a></details>
+      <details><summary>Regulations<svg><use href="#i-chev"/></svg></summary>
+        <a href="https://ph.747.live/general-terms-and-conditions">General Terms and Conditions</a><a href="https://ph.747.live/privacy-policy">Privacy Policy</a></details>
+    </div>
+    <div class="rg">
+      <span class="rg__21">21+</span>
+      <img src="assets/pagcor.webp" alt="PAGCOR" width="400" height="100" loading="lazy">
+      <a href="https://ph.747.live/osea-self-exclusion">OSEA Self‑Exclusion</a>
+      <a href="https://ph.747.live/bridges-of-hope">Bridges of Hope</a>
+      <a href="https://ph.747.live/pagcor-guarantee">PAGCOR Guarantee</a>
+    </div>
+    <p class="footer__fine">Gambling can be addictive. Know when to stop. Licensed by PAGCOR · COA No. OPG-24-100. Players must be 21 or older.</p>
+  </div>
+</footer>
+
+<!-- ============ BOTTOM TAB BAR ============ -->
+<nav class="tabbar" aria-label="Primary">
+  <a href="https://ph.747.live/"><svg><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="https://ph.747.live/live-casino"><svg><use href="#i-cards"/></svg><span>Live Casino</span></a>
+  <a class="tabbar__fab" href="https://ph.747.live/deposit"><span class="fab"><svg><use href="#i-plus"/></svg></span><span>Deposit</span></a>
+  <a href="https://ph.747.live/promos" aria-current="page"><svg><use href="#i-gift"/></svg><span>Promos</span></a>
+  <button type="button" data-open-sheet aria-haspopup="dialog" aria-controls="sheet"><svg><use href="#i-menu"/></svg><span>Menu</span></button>
+</nav>
+
+<!-- ============ MENU SHEET ============ -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet__backdrop" data-close-sheet></div>
+  <div class="sheet__panel">
+    <div class="sheet__grab" aria-hidden="true"></div>
+    <div class="sheet__top">
+      <h2 id="sheet-title" class="sheet__title">Menu</h2>
+      <button class="icon-btn icon-btn--line" type="button" data-close-sheet aria-label="Close menu"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <label class="search">
+      <svg><use href="#i-search"/></svg>
+      <input type="search" placeholder="Search games, e.g. Speed Baccarat" aria-label="Search games">
+    </label>
+
+    <p class="sheet__group">Sports</p>
+    <div class="tiles">
+      <a href="https://ph.747.live/live"><svg><use href="#i-live"/></svg>Live</a>
+      <a href="https://ph.747.live/pre-match"><svg><use href="#i-ball"/></svg>Pre‑match</a>
+      <a href="https://ph.747.live/powerfull-wheel"><svg><use href="#i-wheel"/></svg>Powerful Wheel</a>
+    </div>
+    <p class="sheet__group">Casino</p>
+    <div class="tiles">
+      <a href="https://ph.747.live/casino"><svg><use href="#i-cards"/></svg>Casino</a>
+      <a href="https://ph.747.live/live-casino"><svg><use href="#i-live"/></svg>Live Casino</a>
+      <a href="https://ph.747.live/promos" aria-current="page"><svg><use href="#i-gift"/></svg>Promos</a>
+    </div>
+    <p class="sheet__group">Tournaments &amp; more</p>
+    <div class="tiles">
+      <a href="https://ph.747.live/tournaments/casino"><svg><use href="#i-trophy"/></svg>Casino Tournaments</a>
+      <a href="https://ph.747.live/tournaments/sports"><svg><use href="#i-trophy"/></svg>Sports Tournaments</a>
+      <a href="https://ph.747.live/blast"><svg><use href="#i-bolt"/></svg>Blast</a>
+      <a href="https://ph.747.live/747"><svg><use href="#i-heart"/></svg>747 💚</a>
+      <a href="https://ph.747.live/maya"><svg><use href="#i-phone"/></svg>Maya mini app</a>
+      <a href="https://tawk.to/"><svg><use href="#i-chat"/></svg>Live chat</a>
+    </div>
+    <div class="sheet__foot">
+      <button type="button" class="btn btn--line btn--sm"><svg><use href="#i-globe"/></svg>English</button>
+      <a class="btn btn--line btn--sm" href="https://ph.747.live/login">Log in</a>
+      <a class="btn btn--gold btn--sm" href="https://ph.747.live/register">Join</a>
+    </div>
+  </div>
+</div>
+

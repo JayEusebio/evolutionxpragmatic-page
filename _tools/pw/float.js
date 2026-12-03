@@ -1,0 +1,21 @@
+const { chromium } = require('playwright-core');
+const path = require('path');
+(async () => {
+  const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+  const url = require('url').pathToFileURL(path.resolve('../../site/index.html')).href;
+  let p = await (await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 })).newPage();
+  await p.goto(url); await p.waitForTimeout(800);
+  await p.evaluate(() => document.querySelector('#terms').scrollIntoView()); await p.waitForTimeout(1500);
+  console.log('mobile floatbar on:', await p.evaluate(() => document.querySelector('[data-floatbar]').classList.contains('is-on')));
+  await p.screenshot({ path: '../../_shots/float390.png' });
+  await p.evaluate(() => scrollTo(0, document.body.scrollHeight)); await p.waitForTimeout(1200);
+  console.log('at footer on:', await p.evaluate(() => document.querySelector('[data-floatbar]').classList.contains('is-on')));
+  p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+  await p.goto(url); await p.waitForTimeout(800);
+  await p.evaluate(() => document.querySelector('.tcards').scrollIntoView({ block: 'center' })); await p.waitForTimeout(1500);
+  const box = await p.locator('.tcard').first().boundingBox();
+  await p.mouse.move(box.x + 20, box.y + 20); await p.mouse.move(box.x + 40, box.y + 30, { steps: 5 }); await p.waitForTimeout(400);
+  console.log('tilt:', await p.evaluate(() => document.querySelector('.tcard').style.transform));
+  await p.screenshot({ path: '../../_shots/tilt1440.png' });
+  await b.close();
+})();

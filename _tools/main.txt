@@ -1,0 +1,135 @@
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar" id="topbar">
+  <div class="topbar__row">
+    <a class="brand" href="https://ph.747.live/" aria-label="747LIVE home">
+      <svg class="brand__mark"><use href="#logo"/></svg>
+      <span class="brand__word">747<b>LIVE</b></span>
+    </a>
+    <nav class="pillnav" aria-label="Main">
+      <a href="https://ph.747.live/">Home</a>
+      <a href="https://ph.747.live/live">Sports</a>
+      <a href="https://ph.747.live/casino">Casino</a>
+      <a href="https://ph.747.live/live-casino">Live Casino</a>
+      <a href="https://ph.747.live/promos" aria-current="page">Promos</a>
+      <a href="https://ph.747.live/tournaments">Tournaments</a>
+    </nav>
+    <div class="topbar__actions">
+      <button class="icon-btn" type="button" aria-label="Search games" data-open-sheet><svg><use href="#i-search"/></svg></button>
+      <a class="btn btn--line btn--sm hide-xs" href="https://ph.747.live/login">Log in</a>
+      <a class="btn btn--gold btn--sm" href="https://ph.747.live/register">Join</a>
+    </div>
+  </div>
+  <nav class="rail" aria-label="Sections">
+    <a href="https://ph.747.live/live"><svg><use href="#i-live"/></svg>Live Sports</a>
+    <a href="https://ph.747.live/pre-match"><svg><use href="#i-ball"/></svg>Pre‑match</a>
+    <a href="https://ph.747.live/casino"><svg><use href="#i-cards"/></svg>Casino</a>
+    <a href="https://ph.747.live/live-casino"><svg><use href="#i-live"/></svg>Live Casino</a>
+    <a href="https://ph.747.live/promos" aria-current="page"><svg><use href="#i-gift"/></svg>Promos</a>
+    <a href="https://ph.747.live/tournaments"><svg><use href="#i-trophy"/></svg>Tournaments</a>
+    <a href="https://ph.747.live/747"><svg><use href="#i-heart"/></svg>747 💚</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ TOP BANNER ============ -->
+  <a class="topbanner" href="https://ph.747.live/live-casino">
+    <img src="assets/banner-top.webp" alt="Live Casino Rebate up to ₱15,000 on Evolution Speed Baccarat and Pragmatic Play FTN Speed Baccarat. Play now." width="1600" height="570" fetchpriority="high">
+  </a>
+
+  <!-- ============ LIVE CASINO GAMES ============ -->
+  <section class="games" aria-labelledby="games-title">
+    <div class="games__head">
+      <h2 id="games-title" class="h2">Live Casino</h2>
+      <a class="games__all" href="https://ph.747.live/live-casino">See all <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="games__track" data-games tabindex="0" aria-label="Live casino games, scroll sideways"></div>
+  </section>
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro reveal" aria-labelledby="intro-title">
+    <h1 id="intro-title" class="intro__title">
+      <span class="intro__l1">747LIVE Live Casino</span>
+      <span class="intro__l2">Rebate</span>
+    </h1>
+    <p class="intro__lead">Earn rebate based on your Live Casino turnover, up to <b>₱15,000</b> a day.</p>
+    <p class="intro__text">At 747Live, your loyalty extends beyond the slots! Now, we’re offering Live Casino Rebate based on your turnover at our Live Casino tables. Rebate will be credited directly to your <b>REAL MONEY</b> balance, so you can keep playing and winning!</p>
+    <a class="btn btn--gold btn--lg intro__cta" href="https://ph.747.live/deposit">Deposit now <svg><use href="#i-arrow"/></svg></a>
+  </section>
+
+  <!-- ============ REBATE CHART ============ -->
+  <section class="section chart" id="chart" aria-labelledby="chart-title">
+    <h2 id="chart-title" class="h2">Live Casino Rebate Chart</h2>
+    <div class="chart__card reveal" data-chart>
+      <div class="chart__cols" aria-hidden="true"><span>Level</span><span>Rebate</span><span>Max rebate</span></div>
+      <ol class="tiers" data-tiers></ol>
+    </div>
+  </section>
+
+  <!-- ============ TERMS (ALWAYS VISIBLE) ============ -->
+  <section class="section terms" id="terms" aria-labelledby="terms-title">
+    <h2 id="terms-title" class="h2">Rebate Terms and Conditions</h2>
+
+    <div class="tcards">
+      <article class="tcard reveal">
+        <div class="tcard__head">
+          <span class="tcard__ico"><svg><use href="#i-bolt"/></svg></span>
+          <h3>Daily Rebate</h3>
+        </div>
+        <p>The rebate will be calculated based on your <b>real money turnover</b> in the Live Casino on games from the <b>Evolution</b> and <b>Pragmatic Play</b> providers (all games included except for Roulette). Minimum daily turnover amount must be <b>₱500</b>.</p>
+        <div class="meter" aria-hidden="true">
+          <div class="meter__bar"><i></i><span class="meter__flag">₱500</span></div>
+          <div class="meter__lbl"><span>₱0</span><span>Rebate starts at ₱500 turnover</span></div>
+        </div>
+      </article>
+
+      <article class="tcard tcard--time reveal">
+        <div class="tcard__head">
+          <span class="tcard__ico"><svg><use href="#i-clock"/></svg></span>
+          <h3>Rebate Credit Time</h3>
+        </div>
+        <p>Rebates will be credited to your <b>REAL MONEY</b> balance every day at 10 AM (GMT +8).</p>
+        <div class="clockrow">
+          <svg class="clock" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" class="clock__face"/>
+            <g class="clock__ticks"></g>
+            <line x1="50" y1="50" x2="50" y2="24" class="clock__h"/>
+            <line x1="50" y1="50" x2="50" y2="14" class="clock__m"/>
+            <circle cx="50" cy="50" r="3.5" class="clock__pin"/>
+          </svg>
+          <div>
+            <p class="clock__big">10:00 <small>AM</small></p>
+            <p class="clock__next">Next credit in <b data-countdown>--:--:--</b></p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="h3 terms__sub">Additional Terms and Conditions</h3>
+    <ol class="aterms">
+      <li class="aterm reveal"><p>The offer is available to all 747.live players.</p></li>
+      <li class="aterm reveal"><p>747.live reserves the right to amend or terminate this promotion at any time without prior notice.</p></li>
+      <li class="aterm reveal"><p>In case of any fraud suspicion, 747.live reserves the right to prohibit players from participating in the given offer at any moment.</p></li>
+      <li class="aterm reveal"><p>We retain the right to amend, suspend, or cancel the campaign with or without cause, subject to PAGCOR's approval.</p></li>
+      <li class="aterm reveal"><p>All players participating in this promotion confirm that they have read and accepted all Terms and Conditions.</p></li>
+      <li class="aterm reveal"><p>All <a href="https://ph.747.live/general-terms-and-conditions">General Terms and Conditions</a> apply.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============ APP ============ -->
+  <section class="section app" aria-labelledby="app-title">
+    <div class="app__card reveal">
+      <h2 id="app-title" class="h2">Play anywhere, anytime</h2>
+      <p>Get the official 747 Live app on your mobile device.</p>
+      <div class="stores">
+        <a class="store" href="https://ph.747.live/fs/apps/747live_latest.apk"><small>Get it on</small>Google Play</a>
+        <a class="store" href="https://apps.apple.com/app/id6756020251"><small>Download on the</small>App Store</a>
+      </div>
+      <p class="app__fine">Free download · Licensed by PAGCOR · COA No. OPG-24-100</p>
+    </div>
+  </section>
+
+</main>
+

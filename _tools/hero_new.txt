@@ -1,0 +1,45 @@
+  <section class="hero" aria-labelledby="hero-title">
+    <a class="topbanner" href="https://ph.747.live/live-casino">
+      <img src="assets/banner-rebate.webp" alt="Live Casino Rebate up to ₱15K: Speed Baccarat by Evolution and Fortune Speed Baccarat by Pragmatic Play. Play now." width="402" height="707" fetchpriority="high">
+    </a>
+
+    <div class="hero__copy">
+      <p class="kicker">Promotions / Live Casino</p>
+      <h1 id="hero-title" class="hero__title">
+        <span class="hero__l1">Live Casino</span>
+        <span class="hero__l2">Rebate</span>
+      </h1>
+      <p class="hero__amount"><b>₱<span data-count-to="15000">15,000</span></b><span>maximum rebate<br>every day</span></p>
+      <p class="hero__sub">Get a percentage of your daily Live Casino turnover back. It applies to Evolution and Pragmatic Play tables and is paid to your <b>REAL MONEY</b> balance every morning.</p>
+
+      <div class="hero__ctas">
+        <a class="btn btn--gold btn--lg" href="https://ph.747.live/deposit">Deposit now <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--line btn--lg" href="#chart">See the chart</a>
+      </div>
+
+      <div class="payout" role="timer" aria-live="off">
+        <span class="payout__ico"><svg><use href="#i-clock"/></svg></span>
+        <span class="payout__txt"><small>Next payout · 10:00 AM GMT+8</small><b data-countdown>--:--:--</b></span>
+      </div>
+    </div>
+
+    <div class="ribbons" aria-hidden="true">
+      <svg class="ribbon ribbon--back" viewBox="0 0 1600 140" preserveAspectRatio="xMidYMid slice">
+        <path id="rb1" d="M0 92 C 200 30, 300 30, 400 70 S 600 120, 800 70 S 1000 20, 1200 70 S 1400 120, 1600 60"/>
+        <use href="#rb1" class="ribbon__band"/>
+        <text><textPath href="#rb1" startOffset="0" class="ribbon__text" data-ribbon data-repeat="6">DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ </textPath></text>
+      </svg>
+      <svg class="ribbon ribbon--front" viewBox="0 0 1600 140" preserveAspectRatio="xMidYMid slice">
+        <path id="rb2" d="M0 44 C 200 110, 300 110, 400 72 S 600 24, 800 72 S 1000 120, 1200 72 S 1400 24, 1600 84"/>
+        <use href="#rb2" class="ribbon__band"/>
+        <text><textPath href="#rb2" startOffset="0" class="ribbon__text" data-ribbon data-repeat="6" data-dir="-1">UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ </textPath></text>
+      </svg>
+    </div>
+
+    <ul class="facts" aria-label="Key facts">
+      <li class="facts--red"><b>₱500</b><span>minimum daily turnover</span></li>
+      <li class="facts--violet"><b>0.3%</b><span>top rebate rate</span></li>
+      <li class="facts--gold"><b>10 AM</b><span>credited daily</span></li>
+    </ul>
+  </section>
+

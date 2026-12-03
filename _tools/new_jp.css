@@ -1,0 +1,58 @@
+/* ==========================================================
+   MAX DAILY REBATE: slot reels inside a lit marquee frame
+   ========================================================== */
+.jackpot { padding-top: clamp(72px, 14vw, 140px); }
+.jp {
+  position: relative; display: grid; justify-items: center; text-align: center;
+  margin-top: 90px; padding: 0 20px 30px; border-radius: 32px;
+  background: radial-gradient(90% 70% at 0% 0%, rgba(226,38,77,.30), transparent 60%),
+              radial-gradient(90% 70% at 100% 100%, rgba(123,53,224,.32), transparent 60%), var(--surface);
+  box-shadow: 0 0 0 1px var(--line) inset, 0 40px 80px -40px rgba(0,0,0,.8);
+}
+.jp__art { width: 230px; height: auto; margin-top: -100px; filter: drop-shadow(0 30px 36px rgba(0,0,0,.6)); pointer-events: none; }
+.jp__body { display: grid; justify-items: center; width: 100%; container-type: inline-size; }
+.jp__k { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; font: 500 12px/1 var(--f-sans); letter-spacing: .22em; text-transform: uppercase; color: var(--mint); }
+
+.jp__machine {
+  position: relative; margin-top: 18px; padding: clamp(14px, 4cqi, 22px) clamp(14px, 4.5cqi, 26px); border-radius: 26px;
+  background: linear-gradient(180deg, #2a0f26, #12060f);
+  box-shadow: 0 0 0 1px rgba(255, 214, 120, .5) inset, 0 0 0 6px rgba(255, 214, 120, .06), 0 24px 50px -22px rgba(226, 38, 77, .65);
+}
+.jp__machine::before { /* chasing marquee lights around the frame */
+  content: ""; position: absolute; inset: 5px; border-radius: 21px; padding: 4px; pointer-events: none;
+  background: radial-gradient(circle, #ffd27a 0 1.7px, transparent 2.6px) 0 0 / 14px 14px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  filter: drop-shadow(0 0 3px rgba(255, 197, 49, .9)); animation: chase 1.2s steps(2) infinite; opacity: .9;
+}
+@keyframes chase { to { background-position: 7px 7px; } }
+.jp__reels {
+  display: flex; align-items: center; justify-content: center; gap: .06em;
+  font: 400 min(132px, 19cqi)/1 var(--f-display); color: #fff; font-variant-numeric: tabular-nums;
+}
+.reel {
+  position: relative; width: .64em; height: 1.12em; overflow: hidden; border-radius: .12em;
+  background: linear-gradient(180deg, #070207, #2b0d2a 50%, #070207);
+  box-shadow: 0 0 0 1px rgba(255, 214, 120, .35) inset, 0 .12em .2em rgba(0,0,0,.75) inset, 0 -.12em .2em rgba(0,0,0,.75) inset;
+}
+.reel::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(255,255,255,.16), transparent 38%, transparent 62%, rgba(0,0,0,.4)); }
+.reel > span { display: flex; flex-direction: column; }
+.reel i, .reel--fix {
+  font-style: normal; height: 1.12em; line-height: 1.12em; text-align: center;
+  background: linear-gradient(180deg, #ffffff 10%, #ffd3dc 50%, #ff4d6a 95%); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.reel--fix { display: grid; place-items: center; padding: 0 .02em; }
+.jp.spin .reel > span { transform: translateY(calc((20 + var(--d)) * -1.12em)); transition: transform calc(1.5s + var(--k) * .2s) cubic-bezier(.2, .9, .25, 1.04) .25s; }
+
+.jp__lead { max-width: 24ch; margin-top: 26px; font: 600 clamp(19px, 5.4vw, 28px)/1.3 var(--f-sans); letter-spacing: -.01em; }
+.jp__lead .hl { padding: 0 .18em; margin: 0; }
+.jp__txt { max-width: 46ch; margin-top: 14px; color: var(--mute); font-size: 15px; line-height: 1.65; }
+.jp__txt b { color: var(--ink); }
+.jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
+.jump a {
+  display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px;
+  box-shadow: 0 0 0 1px var(--line-2) inset; text-decoration: none; font-size: 14px; font-weight: 500;
+  transition: box-shadow .3s, background .3s, gap .3s var(--ease-out);
+}
+.jump a svg { width: 16px; height: 16px; color: var(--lime); transform: rotate(90deg); }
+.jump a:hover { gap: 12px; background: rgba(255,255,255,.04); box-shadow: 0 0 0 1px var(--lime) inset; }

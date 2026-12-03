@@ -1,0 +1,43 @@
+{
+ "url": "https://www.747live.bet/",
+ "fixedBottom": [
+  {
+   "cls": "BottomNavigation_bottomNavigation__on6N3",
+   "html": "223 | Live | Pre-Match | 0 | Betslip | Casino | Games | Blue | Envelope",
+   "links": [
+    [
+     "223\nLive",
+     "https://www.747live.bet/live"
+    ],
+    [
+     "Pre-Match",
+     "https://www.747live.bet/prematch"
+    ],
+    [
+     "Casino",
+     "https://www.747live.bet/casino"
+    ],
+    [
+     "Games",
+     "https://www.747live.bet/games"
+    ],
+    [
+     "Blue Envelope",
+     "https://www.747live.bet/blue-envelope"
+    ]
+   ]
+  },
+  {
+   "cls": "sc-cwHptR cMyUUS",
+   "html": "Single",
+   "links": []
+  }
+ ],
+ "top": [
+  [
+   "Login / Sign Up",
+   "",
+   ""
+  ]
+ ]
+}

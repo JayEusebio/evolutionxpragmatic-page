@@ -1,0 +1,221 @@
+ }
+
+    function isAdminMode() {
+        return false;
+    }
+
+    function isPreviewMode() {
+        return false;
+    }
+
+    function isHomePage() {
+        return 0;
+    }
+
+    function isUrlIncludesHomeAlias() {
+        var pathArray = window.location.pathname.split('/');
+        var homeAlias = "live-casino-rebate";
+        return (isHomePage() && (pathArray[1] == homeAlias || pathArray[2] == homeAlias));
+    }
+
+    function redirectHomePage() {
+        unsetAliasCookie();
+        return window.location.replace(window.location.protocol + "//" + window.location.host );
+        var pathArray = window.location.pathname.split('/');
+        var homeAlias = 'home';
+
+        if (pathArray.pop() == homeAlias) {
+            return window.location.replace(window.location.protocol + "//" + window.location.host + pathArray.join('/'));
+        }
+
+        return false;
+    }
+
+</script>
+
+
+                        <meta name="apple-mobile-web-app-capable" content="yes">
+
+<style>
+  
+  .accMenu .Change-Password { 
+
+	display: none; 
+}
+  .accountModal.accountModal--mobile .listItem:has(.account_listName.tabChangePassword) {
+  display: none;
+}
+/*mobile-logo*/
+#column3771 {
+  padding: 0px 0px!important;  
+}
+#column3772 {
+  padding: 0px 0px!important;  
+}
+/*end-mobile-logo*/
+  
+  .admin .main-typography .mobile [data-widget="CasinoProviders"][layout="1"], html .mobile [data-widget="CasinoProviders"][layout="1"]{
+  
+min-height:0px!important;  
+}
+   #bottom-navigation {height:51px !important;}
+  [data-widget="BottomNavigation"] {height:51px !important;}
+  
+  
+  
+  @media screen and (max-width: 870px) {
+
+.desktop [datacolumn-id="3039"] {max-width: 14%!important;}
+.desktop [datacolumn-id="3040"] {max-width: 46%!important;}
+}
+  
+  #m5943,#m5941,#m5944 {padding: 0!important;}
+  #3041 {padding:0px 40pxImportant;}
+  
+    
+.bonus-percent{
+background-color: green!important;
+}
+
+.bottone_slide {
+width:100px;
+height:60px;
+}
+
+.blink_me {
+  animation: blinker 2s linear 10;
+}
+
+.header_raffle h3 a,
+.raffleDiv h3 a
+{
+  color:#d4af37;
+}
+
+
+.header_raffle h3 span,
+.raffleDiv h3 span
+{
+   color:white;
+
+}
+  
+.yapayInternalMessage
+{
+	text-decoration: underline;
+  	color: #009c6f;
+}  
+
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
+}
+
+.payment-infotext a
+{
+text-decoration:underline;
+}
+  
+.range-input-block {
+  display: none!Important;
+  }
+  
+.unit-range {
+  visibility: hidden!Important;
+  }
+  
+.cash-out-auto-partial-container .partial-radio-button-container {
+  display: none!Important;
+  }
+  
+.partial-container {
+  display: none!Important;
+  }
+  
+.account-popup-container .account-popup-currency-input input {
+  pointer-events: none!Important;
+  }
+  
+.inbox .ember-view a
+  {text-decoration: underline !important;}
+  
+  span.xOddButton__coef {
+    color: var(--v3-primary-color);
+}
+.xOddButton span {
+    font-weight: bold !important;
+}
+  
+
+ 
+
+  
+</style>
+
+<!-- For hide not ready pages from navbar -->
+<style>
+.v3-icon.loyaltyProgressCard__iconsGroup__icon:nth-child(1), .v3-icon.loyaltyProgressCard__iconsGroup__icon:nth-child(3), .accountModal__body .loyaltyPointsWrapper .customMenu__wrapper .customMenu__item:nth-child(3), .loyaltyProgressCard .loyaltyProgressCard__iconsGroup {
+  display: none !important;
+}
+  
+/*bottom-navigation*/
+  /* Hide wheel icon hid for prematch page */
+body:has(#sportsbookWrapper) #bottom-navigation > div:nth-child(7) {
+  display: none !important;
+}
+/* Hide wheel icon hid for prematch page */
+  
+  .mobile .az__casinoGames__wrapper:not(.az__casinoGames__wrapper--desktop) {
+    height: 210px;
+}
+
+.mobile .x-casinoGameCardImageWrapper {
+    padding-top: 150%;
+}
+
+/*Loyalty points title hide*/
+.loyaltyLevelsInfo__title {
+  display: block !important;
+}
+/*Loyalty points title hide*/
+/*bottom-navigation*/
+#bottom-navigation {
+  background: linear-gradient(90deg,rgba(25, 43, 74, 1) 0%, rgba(0, 103, 63, 1) 48%, rgba(25, 43, 74, 1) 100%) !important;
+}
+
+  
+#bottom-navigation .v3-icon {
+  height: 27px !important;
+}
+  
+#bottom-navigation .v3-icon img {
+  width: 40px !important;
+  height: 40px !important;
+  top: -6px !important;
+}
+  
+#bottom-navigation .v3-icon .bet-count__wrapper {
+  top: -2px !important;
+}
+</style>
+
+<!-- For hide not ready pages from navbar -->
+
+<style>
+div#intercom_help {
+  padding: 16px 10px !important;
+  bottom: calc(27% + 80px) !important;
+}
+  
+/* STory COMPONENT */
+
+.storiesCategoryCircle__title {
+  text-transform: uppercase !important;
+  font-weight: 900 !important;
+  overflow: visible !important;;
+}
+
+/* STory COMPONENT */
+
+/*loyalt

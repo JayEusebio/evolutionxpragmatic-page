@@ -1,0 +1,24 @@
+[
+  {
+    "created_at": "2026-10-22T08:29:29.488754Z",
+    "display_name": "GPT Image 2.5",
+    "id": "bfc46fd3-38bc-44a0-b7f8-56c1e9c8da88",
+    "job_type": "gpt_image_2_5",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KH0mq5eTNt3Xw1KrinwFYZTiH0/hf_20261022_082929_bfc46fd3-38bc-44a0-b7f8-56c1e9c8da88_min.webp",
+    "params": {
+      "aspect_ratio": "1:1",
+      "background": "transparent",
+      "height": 1024,
+      "medias": [],
+      "model": "flare",
+      "prompt": "An open treasure chest in glossy black lacquer with deep royal purple panels and crimson red velvet lining, thin brushed gold trim and corners, overflowing with gold coins and a few purple and red casino chips, several gold coins popping out mid-air above it, viewed at a dynamic three-quarter angle. Premium 3D product render, isolated object on a fully transparent background, no shadow plate, no text, no logos. Soft studio key light with warm red and cool lilac rim lights, subtle reflections, octane render quality, centered composition with generous padding.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1024
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KH0mq5eTNt3Xw1KrinwFYZTiH0/hf_20261022_082929_bfc46fd3-38bc-44a0-b7f8-56c1e9c8da88.png",
+    "status": "completed"
+  }
+]

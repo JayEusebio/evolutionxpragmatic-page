@@ -1,0 +1,52 @@
+/* the levels as a climb: five columns filled by the rebate, the jet flying over the top */
+.levels { margin-top: 28px; }
+.climb { position: relative; padding-top: 96px; }
+.climb__trail { position: absolute; left: 0; top: 20px; width: 100%; height: calc(100% - 120px); overflow: visible; pointer-events: none; }
+.climb__trail path { fill: none; stroke: var(--mint); stroke-width: 1.5; stroke-dasharray: 4 7; vector-effect: non-scaling-stroke; opacity: .55; }
+.climb__jet { position: absolute; z-index: 2; right: -2%; top: -18px; width: 50%; max-width: 330px; height: auto; pointer-events: none; filter: drop-shadow(0 26px 30px rgba(0,0,0,.6)); animation: fly 7s ease-in-out infinite; }
+@keyframes fly { 50% { transform: translate(-6px, -10px) rotate(-2deg); } }
+.climb__cols { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; align-items: end; height: 320px; }
+.col {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 8px; height: 100%; min-width: 0;
+  padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.col__ico { width: 34px; height: 34px; border-radius: 10px; transition: transform .45s var(--ease-pop), box-shadow .3s; }
+.col__bar {
+  position: relative; width: 100%; height: calc((100% - 100px) * var(--h)); min-height: 44px; overflow: hidden;
+  border-radius: 14px 14px 8px 8px; background: var(--surface-2); box-shadow: 0 0 0 1px var(--line) inset;
+  transform-origin: 50% 100%; transition: box-shadow .3s;
+}
+.js .col__bar { transform: scaleY(0); transition: transform 1s var(--ease-out), box-shadow .3s; transition-delay: calc(var(--i) * 90ms); }
+.js .climb.in .col__bar { transform: none; }
+.col__fill {
+  position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--w, 0) * 100%); min-height: 3px;
+  background: linear-gradient(180deg, var(--lime), var(--green)); transition: height .7s var(--ease-out);
+}
+.col__fill::before { /* a soft wave riding on top of the fill */
+  content: ""; position: absolute; left: -50%; top: -6px; width: 200%; height: 12px; border-radius: 45%;
+  background: var(--lime); opacity: .55; animation: wave 3.5s linear infinite;
+}
+@keyframes wave { to { transform: translateX(25%); } }
+.col__max { position: absolute; z-index: 1; left: 0; right: 0; top: 10px; text-align: center; font: 600 11px/1 var(--f-sans); color: var(--mute); }
+.col__pct { font: 400 18px/1 var(--f-display); color: var(--ink); }
+.col__name { height: 28px; font-size: 10.5px; line-height: 1.25; text-align: center; color: var(--dim); transition: color .3s; }
+.col:hover .col__ico { transform: translateY(-3px); }
+.col[aria-checked="true"] .col__bar { box-shadow: 0 0 0 2px var(--lime) inset, 0 14px 40px -12px rgba(200,242,74,.6); }
+.col[aria-checked="true"] .col__ico { transform: translateY(-4px) scale(1.15); box-shadow: 0 0 0 2px var(--lime); }
+.col[aria-checked="true"] .col__name { color: var(--ink); }
+.col.is-max .col__max { color: var(--lime-ink); }
+
+.pick { margin-top: 22px; padding: 24px 22px; border-radius: 28px; background: var(--surface); box-shadow: 0 0 0 1px var(--line) inset; }
+.pick__top { display: flex; align-items: center; gap: 14px; }
+.pick__ico { width: 56px; height: 56px; flex: none; border-radius: 16px; }
+.pick__k { color: var(--dim); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.pick__name { font: 400 clamp(28px, 8vw, 40px)/1 var(--f-display); text-transform: uppercase; }
+.pick__stats { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 10px; margin-top: 22px; }
+.pick__stats small { display: block; color: var(--dim); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.pick__stats b { display: block; margin-top: 4px; font: 400 clamp(22px, 6.4vw, 34px)/1 var(--f-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pick__stats .pick__pay b { color: var(--lime); }
+.pick__meter { margin-top: 20px; height: 8px; border-radius: 8px; background: var(--surface-2); overflow: hidden; }
+.pick__meter i { display: block; height: 100%; width: calc(var(--w, 0) * 100%); min-width: 4px; border-radius: inherit; background: linear-gradient(90deg, var(--green), var(--lime)); transition: width .7s var(--ease-out); }
+.pick__note { margin-top: 10px; color: var(--mute); font-size: 13px; }
+.pick.swap .pick__top { animation: swapIn .5s var(--ease-out); }
+@keyframes swapIn { from { opacity: 0; transform: translateY(8px); } }

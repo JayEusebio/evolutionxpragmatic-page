@@ -1,0 +1,24 @@
+[
+  {
+    "created_at": "2026-10-22T04:14:25.972087Z",
+    "display_name": "GPT Image 2.5",
+    "id": "1cf95dd3-255e-43d5-859a-075753472cfc",
+    "job_type": "gpt_image_2_5",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KH0mq5eTNt3Xw1KrinwFYZTiH0/hf_20261022_041425_1cf95dd3-255e-43d5-859a-075753472cfc_min.webp",
+    "params": {
+      "aspect_ratio": "1:1",
+      "background": "transparent",
+      "height": 1024,
+      "medias": [],
+      "model": "flare",
+      "prompt": "A modern smartphone floating at a dynamic three-quarter angle, its screen showing a glowing green felt baccarat table with two face-down playing cards, a few green casino chips orbiting the phone. Premium 3D product render, isolated object on a fully transparent background, no shadow plate, no text, no logos. Glossy materials, deep emerald green and jet black with thin brushed gold accents, soft studio key light with cool mint rim light, subtle reflections, octane render quality, centered composition with generous padding.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1024
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KH0mq5eTNt3Xw1KrinwFYZTiH0/hf_20261022_041425_1cf95dd3-255e-43d5-859a-075753472cfc.png",
+    "status": "completed"
+  }
+]

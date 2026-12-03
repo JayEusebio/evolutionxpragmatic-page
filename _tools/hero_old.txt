@@ -1,0 +1,44 @@
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__card">
+      <p class="kicker">Promotions / Live Casino</p>
+      <h1 id="hero-title" class="hero__title">
+        <span class="hero__l1">Live Casino</span>
+        <span class="hero__l2">Rebate</span>
+      </h1>
+      <p class="hero__sub">Get a percentage of your daily Live Casino turnover back, up to <b>₱15,000</b>. It applies to Evolution and Pragmatic Play tables and is paid to your <b>REAL MONEY</b> balance every morning.</p>
+
+      <div class="stage" aria-hidden="true">
+        <svg class="ribbon ribbon--back" viewBox="0 0 800 220" preserveAspectRatio="none">
+          <path id="rb1" d="M-40 150 C 160 60, 320 60, 420 110 S 680 180, 860 70"/>
+          <use href="#rb1" class="ribbon__band"/>
+          <text><textPath href="#rb1" startOffset="0" class="ribbon__text" data-ribbon>DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦ DAILY REBATE ✦ REAL MONEY ✦ EVERY DAY 10 AM ✦</textPath></text>
+        </svg>
+        <img class="stage__hero" src="assets/banner-rebate.webp" alt="" width="402" height="707" fetchpriority="high">
+        <svg class="ribbon ribbon--front" viewBox="0 0 800 220" preserveAspectRatio="none">
+          <path id="rb2" d="M-40 70 C 140 170, 340 190, 460 130 S 700 40, 860 150"/>
+          <use href="#rb2" class="ribbon__band"/>
+          <text><textPath href="#rb2" startOffset="0" class="ribbon__text" data-ribbon data-dir="-1">UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦ UP TO ₱15K ✦ EVOLUTION ✦ PRAGMATIC PLAY ✦</textPath></text>
+        </svg>
+        <img class="float float--jet" src="assets/tier-jet.webp" alt="" width="150" height="150">
+        <img class="float float--eco" src="assets/tier-economy.webp" alt="" width="132" height="144">
+        <div class="badge"><small>Up to</small><b>₱<span data-count-to="15000">15,000</span></b><small>a day</small></div>
+      </div>
+
+      <div class="hero__ctas">
+        <a class="btn btn--dark btn--lg" href="https://ph.747.live/deposit">Deposit now <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--line btn--lg" href="#chart">See the chart</a>
+      </div>
+
+      <div class="payout" role="timer" aria-live="off">
+        <span class="payout__ico"><svg><use href="#i-clock"/></svg></span>
+        <span class="payout__txt"><small>Next payout · 10:00 AM GMT+8</small><b data-countdown>--:--:--</b></span>
+      </div>
+    </div>
+
+    <ul class="facts" aria-label="Key facts">
+      <li class="facts--deep"><b>₱500</b><span>minimum daily turnover</span></li>
+      <li class="facts--mint"><b>0.3%</b><span>top rebate rate</span></li>
+      <li class="facts--gold"><b>10 AM</b><span>credited daily</span></li>
+    </ul>
+  </section>
+

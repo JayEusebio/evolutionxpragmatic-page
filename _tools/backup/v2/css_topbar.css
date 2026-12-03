@@ -1,0 +1,55 @@
+
+/* ==========================================================
+   TOP BAR
+   ========================================================== */
+.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: var(--nav-bg);
+  border-bottom: 3px solid #d4af37;
+}
+.topbar__row { height: calc(var(--top-h) - 3px); display: flex; align-items: center; gap: 12px; padding: 0 16px; }
+.topbar__logo { display: block; flex: none; margin-right: auto; }
+.topbar__logo img { width: 52px; height: auto; }
+.topbar__actions { display: flex; align-items: center; gap: 10px; }
+.topbar__chat {
+  width: 40px; height: 40px; display: grid; place-items: center; border-radius: 8px;
+  background: rgba(255,255,255,.1); color: #fff; transition: background .2s;
+}
+.topbar__chat:hover { background: rgba(255,255,255,.18); }
+.topbar__chat svg { width: 20px; height: 20px; }
+.topbar__login {
+  height: 40px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 8px; border: 2px solid #fff;
+  color: #fff; text-decoration: none; white-space: nowrap; font: 500 16px/1 var(--f-nav); letter-spacing: .03em;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.topbar__login:hover { background: #fff; color: var(--nav-bg); }
+.topbar__menu { width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 8px; background: none; color: #fff; cursor: pointer; }
+.topbar__menu svg { width: 22px; height: 22px; }
+
+/* desktop main nav, same items as the original */
+.mainnav { display: none; align-items: center; gap: 2px; }
+.mainnav > a, .mainnav__drop > button {
+  position: relative; height: 40px; display: inline-flex; align-items: center; gap: 4px; padding: 0 11px; border: 0; background: none; cursor: pointer;
+  color: #fff; text-decoration: none; text-transform: uppercase; font: 400 15px/1 var(--f-nav); letter-spacing: .02em; white-space: nowrap;
+  transition: color .2s;
+}
+.mainnav > a::after, .mainnav__drop > button::after { /* gold underline that grows in */
+  content: ""; position: absolute; left: 11px; right: 11px; bottom: 4px; height: 2px; border-radius: 2px; background: var(--gold);
+  transform: scaleX(0); transition: transform .3s var(--ease-out);
+}
+.mainnav > a:hover, .mainnav__drop:hover > button, .mainnav__drop > button[aria-current] { color: var(--gold); }
+.mainnav > a:hover::after, .mainnav__drop:hover > button::after, .mainnav__drop > button[aria-current]::after { transform: scaleX(1); }
+.mainnav svg { width: 14px; height: 14px; transition: transform .25s; }
+.mainnav__drop:hover svg, .mainnav__drop:focus-within svg { transform: rotate(180deg); }
+.mainnav__new { position: absolute; top: -3px; right: 2px; padding: 2px 5px; border-radius: 4px; background: var(--red); color: #fff; font: 700 8px/1 var(--f-sans); font-style: normal; letter-spacing: .04em; }
+.mainnav__drop { position: relative; }
+.mainnav__menu {
+  position: absolute; top: 100%; left: 0; min-width: 220px; padding: 8px; border-radius: 14px; text-align: left;
+  background: var(--nav-bg); box-shadow: 0 0 0 1px rgba(212,175,55,.45), 0 24px 50px -20px rgba(0,0,0,.95);
+  opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .25s, transform .3s var(--ease-out), visibility 0s .3s;
+}
+.mainnav__drop:hover .mainnav__menu, .mainnav__drop:focus-within .mainnav__menu { opacity: 1; visibility: visible; transform: none; transition: opacity .25s, transform .3s var(--ease-out); }
+.mainnav__menu--wide { width: 520px; display: grid; grid-template-columns: 1fr 1fr; left: auto; right: -120px; }
+.mainnav__menu a { display: block; padding: 9px 12px; border-radius: 8px; color: rgba(255,255,255,.8); text-decoration: none; font: 400 14.5px/1.2 var(--f-nav); letter-spacing: .02em; transition: background .2s, color .2s; }
+.mainnav__menu a:hover { background: rgba(255,255,255,.08); color: #fff; }
+.mainnav__menu a[aria-current="page"] { color: var(--gold); font-weight: 600; }

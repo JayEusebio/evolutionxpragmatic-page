@@ -1,0 +1,11 @@
+import re
+old=open('_tools/backup/index.html',encoding='utf-8').read()
+L=old.split('\n')
+head=open('_tools/new_head.html',encoding='utf-8').read()
+main=open('_tools/new_main.html',encoding='utf-8').read()
+mid='\n'.join(L[14:108])
+sheet='\n'.join(L[270:])
+logos=re.findall(r'<svg class="store__logo".*?</svg>',old)
+k=iter(logos)
+main=re.sub(r'<svg class="store__logo".*?</svg>',lambda m: next(k),main)
+open('site/index.html','w',encoding='utf-8').write(head+mid+'\n\n'+main+sheet+'\n')
