@@ -44,7 +44,6 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
 html.embedded{scrollbar-width:none;-ms-overflow-style:none}
 html.embedded::-webkit-scrollbar,html.embedded body::-webkit-scrollbar{width:0;height:0;display:none}
 body {
@@ -270,7 +269,6 @@ main { position: relative; overflow-x: clip; }
    STATEMENT
    ========================================================== */
 .lead { padding-top: clamp(56px, 12vw, 120px); text-align: center; }
-.topbanner--inline { margin-top: clamp(48px, 9vw, 90px); }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px; border-radius: 999px; box-shadow: 0 0 0 1px var(--line-2) inset;
   font: 500 12px/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--mute);
@@ -629,8 +627,7 @@ main { position: relative; overflow-x: clip; }
   .jp__body { justify-items: start; }
   .jump { justify-content: flex-start; }
   .rules { grid-template-columns: repeat(3, 1fr); }
-  .lead { padding-top: 64px; }
-  .lead .statement { max-width: 13em; font-size: clamp(56px, 6vw, 88px); }
+  .lead .statement { max-width: 11.5em; }
   .lead__foot { grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 40px; text-align: left; }
   .head { display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 40px; }
   .head .label { grid-column: 1; }

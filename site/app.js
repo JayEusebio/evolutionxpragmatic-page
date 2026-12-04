@@ -98,9 +98,21 @@
     });
     // words and pills, in reading order
     const units = $$('.wd, .pill', statement);
-    // the statement opens the page, so it lights up word by word right away (not on scroll)
     if (reduceMotion) units.forEach(u => u.classList.add('on'));
-    else units.forEach((u, i) => setTimeout(() => u.classList.add('on'), 250 + i * 70));
+    else {
+      let raf = 0;
+      const paint = () => {
+        raf = 0;
+        const r = statement.getBoundingClientRect(), vh = innerHeight;
+        // 0 when the top reaches 85% of the screen, 1 when the bottom reaches 55%
+        const k = Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (r.height + vh * 0.3)));
+        const lit = Math.round(k * units.length);
+        units.forEach((u, i) => u.classList.toggle('on', i < lit));
+      };
+      addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(paint); }, { passive: true });
+      addEventListener('resize', paint);
+      paint();
+    }
   }
 
   /* ---------------- fade-ups ---------------- */
@@ -278,13 +290,15 @@
   };
   tick(); setInterval(tick, 1000);
 
-  /* ---------------- depth: 3D art floats against the scroll ---------------- */
+  /* ---------------- depth: banner drifts slower than the page, 3D art floats against the scroll ---------------- */
   if (!reduceMotion) {
+    const bannerImg = $('.topbanner img');
     const floats = $$('[data-float]');
     let raf = 0;
     const frame = () => {
       raf = 0;
-      const vh = innerHeight;
+      const y = scrollY, vh = innerHeight;
+      if (bannerImg && y < bannerImg.offsetHeight) bannerImg.style.transform = `translate3d(0, ${(y * 0.35).toFixed(1)}px, 0)`;
       floats.forEach(el => {
         const r = el.getBoundingClientRect();
         if (r.bottom < -100 || r.top > vh + 100) return;
